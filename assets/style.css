@@ -8,4 +8,4 @@
 
 .profile-download{display:inline-block;margin:22px 0 0;padding:15px 21px;background:#1764d8;color:#fff;border-radius:4px;font-size:13px;font-weight:800}.profile-download:hover{background:#0e53bd;color:white}.profile-download:focus-visible{outline:3px solid #4bb8ff;outline-offset:3px}
 
-.botcheck{display:none!important}.form-status{margin-top:12px;font-size:14px;line-height:1.6;min-height:22px}.form-status.success{color:#17633e;font-weight:700}.form-status.error{color:#ad2929;font-weight:700}.contact-form button:disabled{opacity:.65;cursor:wait}
+.botcheck{display:none!important}.form-status{min-height:22px;margin-top:12px;font-size:14px}.form-status.success{color:#17633e;font-weight:700}.form-status.error{color:#ad2929;font-weight:700}.contact-form button:disabled{opacity:.65;cursor:wait}
