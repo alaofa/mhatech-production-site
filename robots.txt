@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mhatech.com.ng/sitemap.xml
+Sitemap: https://mhatechsolutions.com/sitemap.xml

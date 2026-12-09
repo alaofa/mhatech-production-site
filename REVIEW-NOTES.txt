@@ -1,0 +1,10 @@
+ORIGINALITY REVIEW (PRELIMINARY)
+- Original logo retained.
+- Replaced the previously used tagline with: Technology shaped for the way you grow.
+- Public exact-phrase search did not show an obvious matching company slogan; this is not legal clearance.
+- Existing layout uses common corporate web patterns and was not copied from Ha-Shem source code.
+- Website images were generated with Microsoft Copilot; they do not depict actual Mhatech staff.
+- Check trademark registry and image/logo similarity before official registration.
+- Microsoft, Azure, AWS and Google Workspace are descriptive service references, not claims of partnership.
+- Enquiry form opens email application; no server-side submission. Verify info@mhatechsolutions.com exists.
+- Review content and test on mobile before deployment.
